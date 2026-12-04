@@ -1,0 +1,30 @@
+{
+  "Furniture": {
+    "mape_by_model": {
+      "Seasonal naive": 9.31,
+      "Holt-Winters": 6.67,
+      "Gradient Boosting": 18.54,
+      "Ensemble": 9.99
+    },
+    "best_model": "Holt-Winters"
+  },
+  "Office Supplies": {
+    "mape_by_model": {
+      "Seasonal naive": 13.13,
+      "Holt-Winters": 11.34,
+      "Gradient Boosting": 22.31,
+      "Ensemble": 12.97
+    },
+    "best_model": "Holt-Winters"
+  },
+  "Technology": {
+    "mape_by_model": {
+      "Seasonal naive": 14.91,
+      "Holt-Winters": 9.11,
+      "Gradient Boosting": 27.32,
+      "Ensemble": 14.47
+    },
+    "best_model": "Holt-Winters"
+  },
+  "average_best_mape": 9.04
+}
